@@ -66,10 +66,9 @@
 ### Статистика GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gahagam&show_icons=true&theme=github_dark&hide_border=true&count_private=true&title_color=f9a8d4&icon_color=f9a8d4" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gahagam&layout=compact&theme=github_dark&hide_border=true&title_color=f9a8d4" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=gahagam&show_icons=true&theme=github_dark&hide_border=true&count_private=true&title_color=f9a8d4&icon_color=f9a8d4" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=gahagam&layout=compact&theme=github_dark&hide_border=true&title_color=f9a8d4" height="165" />
 </div>
-
 ---
 
 ### Контакты

@@ -45,14 +45,6 @@
 
 ---
 
-### Моя активность
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gahagam&theme=radical&hide_border=true&background=0D1117&ring=f9a8d4&fire=f9a8d4&currStreakNum=f9a8d4" height="150" />
-</div>
-
----
-
 ### Связаться со мной
 
 <p align="left">

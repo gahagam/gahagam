@@ -1,7 +1,6 @@
 <h1 align="center">Maria Kharkhavkina</h1>
 <p align="center">
   <b>Системный / Бизнес / Дата аналитик</b><br>
-  Самара
 </p>
 
 

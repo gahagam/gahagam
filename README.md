@@ -1,6 +1,6 @@
 <h1 align="center">Maria Kharkhavkina</h1>
 <p align="center">
-  <b>Системный / Бизнес / Дата аналитик</b><br>
+  <b>System / Business / Data analyst</b><br>
 </p>
 
 
